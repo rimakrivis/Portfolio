@@ -1,0 +1,23 @@
+# Rima Krivickienė — AI Engineer
+
+> AI Engineer in Amsterdam building agents, RAG systems and LLM products, with 11+ years of marketing, e-commerce and music management behind her. EU citizen, available immediately. Contact: rima.poderyte@gmail.com
+
+## Pages
+- [About](https://portfolio-music-ai-chatbot.vercel.app/about.html): About Rima Krivickienė: AI Engineer and career changer with a background in biochemistry, marketing, e-commerce and music management.
+- [AI Engineering](https://portfolio-music-ai-chatbot.vercel.app/ai-engineering.html): AI engineering projects by Rima Krivickienė: multi-agent systems, RAG, LLM tools, NLP and computer vision.
+- [Contact](https://portfolio-music-ai-chatbot.vercel.app/contact.html): Get in touch with Rima Krivickienė, AI Engineer in Amsterdam.
+- [Home](https://portfolio-music-ai-chatbot.vercel.app/): AI Engineer in Amsterdam building agents, RAG systems and LLM products — with 11+ years of marketing, e-commerce and music management behind her.
+- [Music & Marketing](https://portfolio-music-ai-chatbot.vercel.app/music.html): Before AI: artist manager for Requiem — three vinyl releases, a merch line, the Rockmergė festival — plus a decade of marketing and e-commerce.
+
+## Case studies
+- [AI Sales Assistant](https://portfolio-music-ai-chatbot.vercel.app/work/ai-sales-assistant.html): AI Sales Assistant: a smart form that fills itself in and adapts to every answer, an AI brief for the team, a RAG offer writer that never invents a price, and one click to send the offer.
+- [Customer Feedback AI](https://portfolio-music-ai-chatbot.vercel.app/work/amazon-nlp.html): Customer Feedback Intelligence System: sentiment analysis, product clustering and AI summaries over 34,000 Amazon reviews.
+- [CIFAR-10 CNNs](https://portfolio-music-ai-chatbot.vercel.app/work/cnn-cifar10.html): CIFAR-10 image classification: ten CNN iterations from a 55.7% baseline to a 93.2% ensemble.
+- [DropOperator](https://portfolio-music-ai-chatbot.vercel.app/work/dropoperator.html): DropOperator: a multi-agent LangGraph platform that turns a song into a complete, dated music release strategy.
+- [Fake News Detection](https://portfolio-music-ai-chatbot.vercel.app/work/fake-news.html): Fake News Detection: an NLP classifier with a triple hybrid ensemble reaching 95.5% accuracy.
+- [ReviewReply](https://portfolio-music-ai-chatbot.vercel.app/work/reviewreply.html): ReviewReply: a Chrome extension that drafts on-brand replies to Google Business reviews with AI, following each business's playbook.
+- [See If We Match](https://portfolio-music-ai-chatbot.vercel.app/work/see-if-we-match.html): See If We Match: an agentic RAG recruiter assistant that checks a job description against a portfolio and rates every requirement with quoted evidence.
+
+## Elsewhere
+- [LinkedIn](https://www.linkedin.com/in/rima-krivickiene-aiengineer)
+- [GitHub](https://github.com/rimakrivis)
