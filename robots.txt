@@ -32,4 +32,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://portfolio-music-ai-chatbot.vercel.app/sitemap.xml
+Sitemap: https://rimakrivis.vercel.app/sitemap.xml
