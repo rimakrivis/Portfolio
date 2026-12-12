@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invisibook — Rima Krivickienė</title>
+<meta name="description" content="Invisibook: a full-stack web app where small businesses type one line or snap a receipt and get a PDF invoice and a bookkeeping row inside their own Google Drive. Next.js, Google Drive and Sheets, AI receipt reading, credits and keyless database access.">
+<link rel="canonical" href="https://rimakrivis.vercel.app/work/invisibook.html">
+<meta property="og:url" content="https://rimakrivis.vercel.app/work/invisibook.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%23E8553C'/></svg>">
+<link href="../css/fonts.css" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="ai" data-root="../">
+<main>
+  <section class="first case-hero">
+    <div class="wrap">
+      <p class="label"><a href="../ai-engineering.html" style="text-decoration:none">← AI Engineering</a> / Case study 01</p>
+      <h1 class="display">Invisibook<span class="accent">.</span></h1>
+      <p class="lede">Invoices and bookkeeping without the paperwork. Type one line or snap a receipt, and the PDF invoice and the journal row appear in your own Google Drive. For small businesses in Lithuania and the Netherlands, in three languages.</p>
+      <dl class="facts">
+        <div><dt class="label">Role</dt><dd>Solo build: product, UX, backend, AI, deployment</dd></div>
+        <div><dt class="label">Built for</dt><dd>Small businesses and their bookkeepers</dd></div>
+        <div><dt class="label">Year</dt><dd>2026</dd></div>
+        <div><dt class="label">Status</dt><dd>Live pilot with real users</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="wrap reveal">
+    <div class="deck" data-src="../assets/slides/invisibook/" data-count="6" data-title="Invisibook"></div>
+    <p class="label deck-caption">Project presentation · use ← → or swipe</p>
+  </div>
+
+  <section style="border-top:0">
+    <div class="wrap grid-12">
+      <p class="label side-label">The problem</p>
+      <div class="prose reveal">
+        <p>Small business owners still write invoices by copying last month's file, working out VAT by hand and keeping a register on the side. Bookkeepers then chase receipts. I built one app that does the typing, the maths and the filing, and keeps every file in the owner's own Google account.</p>
+        <h3>How it works</h3>
+        <ul>
+          <li><strong>Type one line.</strong> "Studio Nova 250 today" becomes a customer, a date and an amount, with a live preview before anything is saved.</li>
+          <li><strong>Or snap a receipt.</strong> AI reads the supplier, date, VAT and currency. The person checks the preview first.</li>
+          <li><strong>Everything lands in their Drive.</strong> A designed PDF in the right year and month folder, plus a row in the yearly journal their bookkeeper already uses.</li>
+          <li><strong>Several business types.</strong> Lithuanian sole traders (with or without VAT), the business certificate and Dutch expenses each get their own journal layout.</li>
+        </ul>
+        <h3>Under the hood</h3>
+        <ul>
+          <li><strong>Full stack.</strong> Next.js, React and TypeScript on Vercel, with Firestore for counts, credits and logs only.</li>
+          <li><strong>One set of rules, two apps.</strong> The invoice maths and journal layouts live in one shared folder, used by the Google Sheet beta and the web app. A recorded test of 25 cases proved the rewrite wrote exactly the same cells.</li>
+          <li><strong>A save never half-saves.</strong> One invoice makes about 20 Google calls. The journal row is written last, and if anything fails the PDF is binned, only the app's own cells are emptied and the credit goes back.</li>
+          <li><strong>AI with limits.</strong> Photos are shrunk and checked in the browser, then read by OpenAI. Daily limits per person, a credit ledger that never charges twice, and the key stays on the server.</li>
+          <li><strong>Safe by design.</strong> The database is reached without any stored password, Drive access is limited to files the app made or the person picked, and Drive tokens are encrypted.</li>
+        </ul>
+        <details class="more">
+          <summary><span class="link-arrow">More technical details</span></summary>
+          <p><strong>Keyless database.</strong> Vercel signs a one-off token per request (OIDC), Google swaps it for a 1-hour token (Workload Identity Federation) and Firestore opens for one robot account only.</p>
+          <p><strong>Sign-in.</strong> Google sign-in with an authorization code and PKCE, a signed one-time state, and a strict content security policy.</p>
+          <p><strong>PDF without a PDF library.</strong> HTML goes into a temporary Google Doc, is exported as PDF, and the Doc is deleted.</p>
+          <p><strong>Journal writes.</strong> Text is written as plain text, so a cell can never be read as a formula. Two saves at once can't take the same row: one lock per client, and 25 parallel saves on 20 credits let exactly 20 through.</p>
+          <p><strong>Tested receipts.</strong> 16 made-up documents over 4 business types, with known right answers, rebuilt with one script.</p>
+        </details>
+        <h3>How I built it</h3>
+        <p>Built with Claude Code as my pair programmer, plus a custom Claude Code skill (<code>/wrap-up</code>) that logs every technical decision as I go. I made the product, architecture and security decisions.</p>
+        <ul class="tags"><li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>Tailwind</li><li>Vercel</li><li>Google Drive / Sheets API</li><li>Apps Script</li><li>Firestore</li><li>OpenAI</li><li>Stripe</li><li>OAuth 2.0 · PKCE</li><li>Claude Code</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><a class="next-case" href="see-if-we-match.html"><span class="label">Next project</span><span class="display">See If We Match →</span></a></div>
+</main>
+<script src="../js/main.js"></script>
+</body>
+</html>

@@ -10,6 +10,7 @@
 - [Music & Marketing](https://rimakrivis.vercel.app/music.html): Before AI: artist manager for Requiem — three vinyl releases, a merch line, the Rockmergė festival — plus a decade of marketing and e-commerce.
 
 ## Case studies
+- [Invisibook](https://rimakrivis.vercel.app/work/invisibook.html): Invisibook: a full-stack web app where small businesses type one line or snap a receipt and get a PDF invoice and a journal row in their own Google Drive.
 - [AI Sales Assistant](https://rimakrivis.vercel.app/work/ai-sales-assistant.html): AI Sales Assistant: a smart form that fills itself in and adapts to every answer, an AI brief for the team, a RAG offer writer that never invents a price, and one click to send the offer.
 - [Customer Feedback AI](https://rimakrivis.vercel.app/work/amazon-nlp.html): Customer Feedback Intelligence System: sentiment analysis, product clustering and AI summaries over 34,000 Amazon reviews.
 - [CIFAR-10 CNNs](https://rimakrivis.vercel.app/work/cnn-cifar10.html): CIFAR-10 image classification: ten CNN iterations from a 55.7% baseline to a 93.2% ensemble.
