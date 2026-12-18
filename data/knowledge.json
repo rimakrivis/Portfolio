@@ -465,7 +465,7 @@
   "id": 77,
   "title": "ReviewReply case study — Stack",
   "url": "/work/reviewreply.html",
-  "text": "Stack\nTypeScript\nChrome Manifest V3\nSide panel · Shadow DOM\nOpenAI structured outputs\ngpt-4o-mini (switchable)\nesbuild\nVitest + jsdom\nModel-comparison eval script"
+  "text": "Stack\nTypeScript\nChrome Manifest V3\nSide panel · Shadow DOM\nOpenAI structured outputs\ngpt-6-luna (switchable)\nesbuild\nVitest + jsdom\nModel-comparison eval script"
  },
  {
   "id": 78,
